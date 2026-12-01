@@ -1,0 +1,6 @@
+camera_paths:
+  ext1_camera: [observation, images, ext1]
+  ext2_camera: [observation, images, ext2]
+  wrist_camera: [observation, images, wrist]
+state_path: [observation, state]
+prompt_path: [prompt]
